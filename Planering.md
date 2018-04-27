@@ -1,3 +1,15 @@
-#Idébeskrivning
+# Idébeskrivning
 
 Idén är en hemsida för ett JavaScript meme-ramverk med "marknadsföring" (typ en showcase med vad ramverket kan göra), dokumentation, guider på hur man ska komma igång och länkar till forum + Github. Den ska ha stöd för desktop och mobil med innehåll som ändrar form beroende på skärmstorlek.
+
+# Skisser
+
+-
+
+# Domskript
+
+På mobilen kan jag ha ett skript som togglar klasser på en meny så att den visar sig och försvinner på hemsidan. Jag ska också ha expanderande menyer på Klass framsidan.
+
+# Bildbehandling
+
+Jag kan ha bilder på personer som utvecklar med ramverket, där kan jag photoshoppa in människor och massa grejer på datorerna och allt möjligt. Jag ska också ha lite diverse minimalistiska bilder där jag kan t.ex. kombinera flera ikoner och sådant för att skapa det jag behöver.
