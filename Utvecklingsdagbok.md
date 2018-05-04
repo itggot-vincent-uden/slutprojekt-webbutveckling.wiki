@@ -1,4 +1,16 @@
-# 2018-03-16
+# 2018-05-04
+## Vad har jag gjort idag?
+- Jobbat på kod-mockupen
+- Fixat in bilder
+
+## Vad har du lärt dig
+- Vad & gör i sass
+- Hur man gör .svg bilder
+
+## Vad ska jag göra nästa gång?
+- Fixa klart kod-fönstret och sedan desktop-anpassa hemsidan
+
+# 2018-04-27
 ## Vad har jag gjort idag?
 - Skrivit klart planering
 - Börjat på hemsidan
@@ -11,7 +23,7 @@
 ## Vad ska jag göra nästa gång?
 - Lägga in allt i grid-systemet på framsidan för mobilen
 
-# 2018-03-16
+# 2018-04-20
 ## Vad har jag gjort idag?
 - Skrivit idébeskrivning
 - Skissat klart alla mobilskisser
