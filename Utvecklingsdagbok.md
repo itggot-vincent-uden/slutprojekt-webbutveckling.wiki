@@ -1,3 +1,14 @@
+# 2018-05-05
+## Vad har jag gjort idag?
+- Desktop-anpassat index.html
+
+## Vad har du lärt dig
+- Positionera .svg bilder
+- Ett smidigt sätt att centrera grejer i en div (med top:50% och sedan transform: translateY(-50%)
+
+## Vad ska jag göra nästa gång?
+- Fixa klart kod-fönstret och desktop-anpassnignen
+
 # 2018-05-04
 ## Vad har jag gjort idag?
 - Jobbat på kod-mockupen
