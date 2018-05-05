@@ -8,7 +8,7 @@ Idén är en hemsida för ett JavaScript meme-ramverk med "marknadsföring" (typ
 
 # Domskript
 
-På mobilen kan jag ha ett skript som togglar klasser på en meny så att den visar sig och försvinner på hemsidan. Jag ska också ha expanderande menyer på Klass framsidan.
+På mobilen kan jag ha ett skript som togglar klasser på en meny så att den visar sig och försvinner på hemsidan. Jag ska också ha expanderande menyer på Klass framsidan. *tillägg* Jag har även ett kod-exempel på hemsidan som skulle kunna göras interaktivt om jag har tid.
 
 # Bildbehandling
 
