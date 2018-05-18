@@ -1,3 +1,16 @@
+# 2018-05-18
+## Vad har jag gjort idag?
+- Gjort färdigt index.html
+- Börjar med docs.html för mobiler
+
+## Vad har jag lärt mig?
+- Exakt hur % fungerar i css
+- Att grid är väldigt användbart på mindre divs ibland
+
+## Vad ska jag göra nästa gång?
+- Lägga in en lista med alla klasser i docs
+- Tillhörande javascript
+
 # 2018-05-05
 ## Vad har jag gjort idag?
 - Desktop-anpassat index.html
