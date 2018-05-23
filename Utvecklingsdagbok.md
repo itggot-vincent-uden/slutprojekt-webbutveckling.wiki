@@ -1,3 +1,15 @@
+# 2018-05-20 till 2018-05-23
+## Vad har jag gjort?
+- Jag har gjort färdigt och desktop-anpassat docs.html
+- Skapat DOM-skript för expanderande av listor på hemsidan
+
+## Vad har jag lärt mig?
+- Hämta saker på id i javascript och skriva hyfsat portabla och generella DOM-skript
+- Göra smidiagre css-transitions
+
+## Vad ska jag göra härnäst?
+- En framsida för en klass
+
 # 2018-05-18
 ## Vad har jag gjort idag?
 - Gjort färdigt index.html
