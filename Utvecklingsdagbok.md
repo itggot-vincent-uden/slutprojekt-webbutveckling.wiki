@@ -1,3 +1,13 @@
+# 2018-05-25
+## Vad har jag gjort?
+- Jag har gjort färdigt och desktop-anpassat coggers.html
+
+## Vad har jag lärt mig?
+- Inte mycket, gjorde mest färdigt allt
+
+## Vad ska jag göra härnäst?
+- Sprisheets och en bild
+
 # 2018-05-20 till 2018-05-23
 ## Vad har jag gjort?
 - Jag har gjort färdigt och desktop-anpassat docs.html
