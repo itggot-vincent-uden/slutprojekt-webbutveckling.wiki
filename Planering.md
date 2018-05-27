@@ -4,7 +4,8 @@ Idén är en hemsida för ett JavaScript meme-ramverk med "marknadsföring" (typ
 
 # Skisser
 
--
+- https://github.com/itggot-vincent-uden/slutprojekt-webbutveckling/blob/master/misc/Skisser-1.pdf
+- https://github.com/itggot-vincent-uden/slutprojekt-webbutveckling/blob/master/misc/Skisser-2.pdf
 
 # Domskript
 
